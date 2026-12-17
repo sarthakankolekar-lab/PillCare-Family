@@ -1,0 +1,41 @@
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+
+# Build outputs
+**/build/
+/build
+/captures
+
+# Android Studio local settings
+.idea/
+*.iml
+
+# Local SDK configuration
+local.properties
+
+# Native build outputs
+.externalNativeBuild/
+.cxx/
+
+# Signing keys & credentials
+*.jks
+*.keystore
+keystore.properties
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files, logs, OS files & editor swap files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
